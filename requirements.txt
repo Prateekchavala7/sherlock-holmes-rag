@@ -1,0 +1,7 @@
+google-genai
+faiss-cpu
+sentence-transformers
+langchain
+langchain-text-splitters
+pypdf
+numpy
