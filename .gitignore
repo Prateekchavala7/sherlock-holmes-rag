@@ -1,0 +1,25 @@
+# API keys and secrets
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Local data
+*.pkl
+*.pickle
+*.faiss
+
+# Google Colab
+drive/
